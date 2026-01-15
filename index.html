@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fomentación del desarrollo de identidad institucional de estudiantes de la básica superior del colegio Dolores Sucre</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #e0f7fa, #fce4ec, #f0f8ff); 
+            color: #333;
+            transition: all 0.5s ease;
+        }
+        #bienv {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #ffb6c1; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2.5em;
+            color: white;
+            z-index: 1000;
+            animation: fadeIn 1s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        #prin {
+            display: none;
+            opacity: 0;
+            animation: slideIn 0.5s ease-in 0.5s forwards;
+        }
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        header {
+            text-align: center;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 10px;
+            margin: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .banner {
+            width: 300%;
+            max-width: 500px;
+            height: 200px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        nav {
+            text-align: center;
+            margin: 20px;
+        }
+        .menu {
+            display: inline-block;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            padding: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .menu-item {
+            display: inline-block;
+            margin: 10px;
+            padding: 15px 20px;
+            background-color: #4fc3f7; 
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .menu-item:hover {
+            background-color: #81c784; 
+            transform: scale(1.05);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+        }
+        .seccion {
+            display: none;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.9);
+            margin: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            animation: fadeInSection 0.5s ease-in;
+        }
+        @keyframes fadeInSection {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .activa {
+            display: block;
+        }
+        iframe {
+            width: 1300px;
+            height: 800px;
+            margin-left: 170px;
+            margin-right: 40px;
+        }
+        h2 {
+            color: #007bff;
+            border-bottom: 2px solid #81c784;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+        .imgini{
+            display: flex;
+            border: 3px solid #ffb6c1; 
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 400px;
+            height: 400px;
+            margin-left: 300px;
+        }
+        .img-seccion {
+            display: block;
+            margin: 20px auto;
+            max-width: 400px;
+            width: 100%;
+            height: auto;
+            border: 3px solid #ffb6c1; 
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin: 10px 0;
+            padding: 10px;
+            background-color: #f0f8ff;
+            border-left: 5px solid #4fc3f7;
+            border-radius: 5px;
+        }
+        a {
+            color: #007bff;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        a:hover {
+            color: #81c784; 
+        }
+        .iframe1 {
+            display: flex;
+            position: fixed;
+            margin-left: 800px;
+            width: 400px;
+            height: 400px;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="bienv"></div>
+    <div id="prin">
+        <header>
+            <img src="banner1.gif" alt="Banner educativo animado" class="banner">
+        </header>
+        <nav>
+            <div class="menu">
+                <div class="menu-item" onclick="mostrarSeccion('inicio')">Inicio - Concepto</div>
+                <div class="menu-item" onclick="mostrarSeccion('importancia')">Importancia</div>
+                <div class="menu-item" onclick="mostrarSeccion('diferencias')">Diferencias</div>
+                <div class="menu-item" onclick="mostrarSeccion('factores')">Factores</div>
+                <div class="menu-item" onclick="mostrarSeccion('estrategias')">Estrategias</div>
+                <div class="menu-item" onclick="mostrarSeccion('glosario')">Glosario</div>
+                <div class="menu-item" onclick="mostrarSeccion('minijuegos')">Minijuegos</div>
+            </div>
+        </nav>
+        <div id="inicio" class="seccion activa">
+            <h2>Inicio - Concepto</h2>
+            <iframe class="iframe1" src="https://www.youtube.com/embed/OwvV2YmtyvQ?si=PtOG4uYwScXHldCX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <img src="inicio.png" alt="Estudiantes en colegio" class="imgini">
+            
+            <p>La identidad institucional se refiere al sentido de pertenencia y lealtad que los estudiantes desarrollan hacia su colegio. En el contexto del colegio Dolores Sucre, esto implica fomentar valores como el respeto, la solidaridad y el compromiso con la institución educativa. La básica superior abarca estudiantes de 8vo a 10mo, donde se prepara la transición a la educación superior.
+                La identidad institucional es el conjunto de valores, principios, normas, creencias y características que definen a una institución y la diferencian de otras.
+En el ámbito educativo, representa la forma en que un colegio se reconoce a sí mismo y es reconocido por su comunidad.<br>
+Incluye aspectos como la misión, visión, historia, símbolos y cultura institucional.<br>
+La identidad institucional se construye con la participación de estudiantes, docentes, autoridades y familias.<br>
+Permite que los estudiantes desarrollen un sentido de pertenencia hacia su institución.<br>
+Además, orienta el comportamiento y las actitudes dentro y fuera del entorno escolar.<br>
+Contribuye a la formación integral de los estudiantes, fortaleciendo valores y responsabilidad social.<br>
+Favorece la convivencia escolar y el respeto a las normas establecidas.<br>
+También refuerza el compromiso y el orgullo de pertenecer a la institución.<br>
+En resumen, la identidad institucional es un elemento clave para el desarrollo educativo y social de los estudiantes.
+            </p>
+        </div>
+        <div id="importancia" class="seccion">
+            <h2>Importancia</h2>
+            <img src="importancia.png" alt="Importancia de la educación" class="img-seccion">
+            <p>Desarrollar la identidad institucional es crucial para el bienestar emocional y académico de los estudiantes. Ayuda a reducir el abandono escolar, mejora la motivación y fortalece el sentido de comunidad. En el colegio Dolores Sucre, esto contribuye a formar ciudadanos responsables y comprometidos con su entorno educativo.
+                La importancia de la identidad institucional radica en que fortalece el sentido de pertenencia de los estudiantes hacia su institución educativa.<br>
+# que los estudiantes se sientan parte activa de la comunidad escolar.<br>
+# el respeto a las normas y a los valores institucionales.<br>
+# a mejorar la convivencia y el clima escolar.<br>
+# la formación en valores como la responsabilidad, el respeto y la solidaridad.<br>
+# a los estudiantes a participar en actividades académicas, culturales y deportivas.<br>
+# a construir una imagen positiva de la institución dentro y fuera de ella.<br>
+# el compromiso de los estudiantes con su proceso educativo.<br>
+# la identificación y el orgullo de pertenecer al colegio.<br>
+En conjunto, la identidad institucional apoya el desarrollo integral y social del estudiante.
+            </p>
+        
+        </div>
+        <div id="diferencias" class="seccion">
+            <h2>Diferencias entre identidad personal e institucional</h2>
+            <img src="diferencia.png" alt="Identidad personal vs institucional" class="img-seccion">
+            <p>La <strong> identidad personal</strong> es única y se refiere a las características individuales, valores y experiencias de cada estudiante. En contraste, la identidad institucional es colectiva, vinculada a la institución educativa, como el colegio Dolores Sucre. Mientras la personal se forma a través de la familia y experiencias personales, la institucional se construye mediante actividades escolares, tradiciones y normas compartidas.
+                La <strong>identidad personal</strong> se refiere a las características propias de cada individuo, como sus valores, creencias, gustos, emociones y forma de pensar.<br>
+Se construye a lo largo de la vida a partir de experiencias personales, familiares y sociales.<br>
+Es única y diferente en cada persona.<br>
+Está relacionada con la personalidad, la autoestima y el autoconcepto.<br>
+
+En cambio, la <strong> identidad institucional</strong> corresponde al conjunto de valores, normas, principios y símbolos que caracterizan a una institución.<br>
+Se construye de manera colectiva dentro de una comunidad educativa u organización.<br>
+No es individual, sino compartida por quienes forman parte de la institución.<br>
+Influye en el comportamiento y la forma de actuar de los estudiantes dentro y fuera del colegio.<br>
+
+En resumen, la identidad personal define quién es una persona, mientras que la identidad institucional define a qué institución pertenece y cómo se identifica con ella.
+            </p>
+        </div>
+        <div id="factores" class="seccion">
+            <h2>Factores influyentes</h2>
+            <img src="factores.png" alt="Factores en educación" class="img-seccion">
+            <p>Los factores que influyen en el desarrollo de la identidad institucional incluyen el ambiente escolar, la participación en actividades extracurriculares, el liderazgo docente y la cultura institucional. En el colegio Dolores Sucre, elementos como las tradiciones, el apoyo de pares y la comunicación efectiva juegan un rol clave.
+                Los factores influyentes en el desarrollo de la identidad institucional son diversos y actúan de manera conjunta.<br>
+# El rol de los docentes es fundamental, ya que transmiten valores y normas con su ejemplo.<br>
+# familia influye al reforzar actitudes de respeto y compromiso con la institución.<br>
+# clima escolar favorece la convivencia y el sentido de pertenencia cuando es positivo.<br>
+# Las autoridades educativas orientan la identidad mediante el cumplimiento de la misión y visión institucional.<br>
+# Las normas de convivencia ayudan a formar hábitos y comportamientos adecuados.<br>
+# Los símbolos institucionales fortalecen el orgullo y la identificación con el colegio.<br>
+# participación estudiantil en actividades académicas y culturales refuerza el compromiso.<br>
+# Las relaciones entre compañeros influyen en la integración y pertenencia grupal.<br>
+Finalmente, las actividades institucionales consolidan la identidad y el vínculo con la comunidad educativa.
+            </p>
+        </div>
+        <div id="estrategias" class="seccion">
+            <h2>Estrategias de fomentación</h2>
+            <img src="factores.png" alt="Estrategias educativas" class="img-seccion">
+            <p>Para fomentar la identidad institucional, se pueden implementar talleres de integración, proyectos colaborativos, ceremonias de reconocimiento y programas de mentoría. En el colegio Dolores Sucre, estrategias como asambleas estudiantiles y actividades deportivas ayudan a reforzar el sentido de pertenencia.
+                La realización de actos cívicos y ceremonias institucionales ayuda a fortalecer el respeto y el sentido de pertenencia.<br>
+# conocimiento de la historia, misión y visión del colegio permite que los estudiantes se identifiquen con la institución.<br>
+# promoción de valores institucionales en el aula refuerza conductas positivas.<br>
+# participación en actividades culturales, deportivas y artísticas fortalece el compromiso escolar.<br>
+# uso adecuado del uniforme y símbolos institucionales fomenta el orgullo institucional.<br>
+# rol activo de los docentes como modelos de conducta influye directamente en los estudiantes.<br>
+# La integración de proyectos institucionales en las materias motiva la identificación con el colegio.<br>
+# trabajo colaborativo y el liderazgo estudiantil fortalecen la participación y responsabilidad.<br>
+# comunicación y el apoyo de la familia refuerzan la identidad institucional.<br>
+Finalmente, un clima escolar positivo y respetuoso consolida el sentido de pertenencia en los estudiantes.
+            </p>
+        </div>
+        <div id="glosario" class="seccion">
+            <h2>Glosario</h2>
+            <img src="glosario.png" alt="Glosario educativo" class="img-seccion">
+            <ul>
+                <li><strong>Identidad institucional:</strong> Sentido de pertenencia a una institución educativa.</li>
+                <li><strong>Básica superior:</strong> Etapa educativa correspondiente a grados 9-11.</li>
+                <li><strong>Fomentación:</strong> Promoción o estímulo de un proceso.</li>
+                <li><strong>Lealtad:</strong> Fidelidad y compromiso con la institución.</li>
+                <li><strong>convivencia escolar:</strong> La convivencia escolar es el conjunto de relaciones, normas y comportamientos que se desarrollan entre los miembros de una comunidad educativa.</li>
+                 <li><strong>Valores institucionales:</strong> Los valores institucionales son los principios éticos y morales que orientan el comportamiento</li>
+                <li><strong>Comportamiento:</strong> El comportamiento es la manera en que una persona actúa</li>
+            </ul>
+        </div>
+        <div id="minijuegos" class="seccion">
+            <h2>Minijuegos</h2>
+            <img src="minijuego.png" alt="Minijuegos educativos" class="img-seccion">
+           <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" allowfullscreen width="795" height="690" frameborder="0" src="https://es.educaplay.com/juego/27370466-word_search_identidad_y_convivencia_escolar.html"></iframe>
+        </div>
+    </div>
+
+    <script>
+        window.onload = function() {
+            const nombre = prompt("Por favor, ingresa tu nombre:");
+            if (nombre) {
+                document.getElementById('bienv').innerHTML = `<h1>¡Bienvenido, ${nombre}!</h1>`;
+                document.getElementById('bienv').style.display = 'flex';
+                setTimeout(function() {
+                    document.getElementById('bienv').style.display = 'none';
+                    document.getElementById('prin').style.display = 'block';
+                }, 3000); 
+            } else {
+                document.getElementById('prin').style.display = 'block';
+            }
+        };
+
+        function mostrarSeccion(idSeccion) {
+            const secciones = document.querySelectorAll('.seccion');
+            secciones.forEach(seccion => seccion.classList.remove('activa'));
+            document.getElementById(idSeccion).classList.add('activa');
+        }
+    </script>
+</body>
+</html>
